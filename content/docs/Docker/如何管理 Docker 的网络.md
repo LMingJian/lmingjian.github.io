@@ -10,11 +10,16 @@ author: LiangMingJian
 
 ```bash
 docker network ls
-docker network inspect my_network # 查看网卡的配置
+```
+
+# 查看网络的 IP 域
+
+```bash
+docker network inspect 网卡名称
 ```
 
 # 清除不要的网络
 
-```
+```bash
 docker network prune
 ```
